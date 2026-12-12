@@ -568,6 +568,18 @@ Server-IP: cranSMP.aternos.me
 </p>
 
 </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<script>
+const supabaseUrl = 'https://uobwbxnnpmnjiawlygxs.supabase.co';
+const supabaseKey = 'DEIN_ANON_KEY_HIER';
+
+const supabase = window.supabase.createClient(
+    supabaseUrl,
+    supabaseKey
+);
+
+console.log("Supabase verbunden");
+</script>
 </body>
 </html>
