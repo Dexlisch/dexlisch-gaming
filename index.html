@@ -200,7 +200,22 @@ linear-gradient(
 
 border-top:3px solid #69b638;
 }
+  
+summary{
+cursor:pointer;
+font-size:22px;
+font-weight:bold;
+list-style:none;
+}
 
+summary::-webkit-details-marker{
+display:none;
+}
+
+details[open]{
+border-color:#7fd84a;
+box-shadow:0 0 20px rgba(105,182,56,.5);
+}
 </style>
 </head>
 
@@ -489,34 +504,34 @@ box-shadow:0 0 20px gold;
 
 <h2 class="section-title">❓ Häufige Fragen</h2>
 
-<div class="card">
-<h3>🪙 Wie bekomme ich DexlischCoins?</h3>
-<p>
+<details class="card">
+<summary>🪙 Wie bekomme ich DexlischCoins?</summary>
+<p style="margin-top:15px;">
 Durch tägliche Belohnungen, Events und zukünftige Minispiele.
 </p>
-</div>
+</details>
 
-<div class="card">
-<h3>⭐ Wie bekomme ich einen Rang?</h3>
-<p>
+<details class="card">
+<summary>⭐ Wie bekomme ich einen Rang?</summary>
+<p style="margin-top:15px;">
 Ränge können mit Coins freigeschaltet werden.
 </p>
-</div>
+</details>
 
-<div class="card">
-<h3>🎨 Kann ich eigene Texturepacks hochladen?</h3>
-<p>
+<details class="card">
+<summary>🎨 Kann ich eigene Texturepacks hochladen?</summary>
+<p style="margin-top:15px;">
 Ja, diese Funktion wird später verfügbar sein.
 </p>
-</div>
+</details>
 
-<div class="card">
-<h3>🌍 Wie joine ich dem Server?</h3>
-<p>
+<details class="card">
+<summary>🌍 Wie joine ich dem Server?</summary>
+<p style="margin-top:15px;">
 Verbinde dich mit der IP:
 <b>cranSMP.aternos.me</b>
 </p>
-</div>
+</details>
 
 </section>
 
