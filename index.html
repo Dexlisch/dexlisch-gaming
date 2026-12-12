@@ -1,223 +1,218 @@
 <!DOCTYPE html>
 <html lang="de">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Dexlisch Network</title>
+<title>Dexlisch Gaming</title>
 
-    <style>
+<style>
 
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
 html{
-    scroll-behavior:smooth;
+scroll-behavior:smooth;
 }
 
 body{
-    background:linear-gradient(180deg,#120d0b,#2b1f18);
-    color:white;
-    font-family:Arial,sans-serif;
-}
-
-section{
-    min-height:100vh;
-    padding:100px 8%;
-}
-
-h1{
-    font-size:70px;
-    color:#ffffff;
-}
-
-h2{
-    font-size:50px;
-    color:#63b32e;
-    margin-bottom:30px;
-}
-
-.placeholder{
-    background:#3a2a20;
-    border:4px solid #63b32e;
-    padding:40px;
-    border-radius:10px;
-    margin-top:20px;
-    box-shadow:0 0 25px rgba(99,179,46,0.35);
+font-family:Arial,sans-serif;
+background:#120d0b;
+color:white;
 }
 
 .navbar{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    background:#1b1411;
-    border-bottom:3px solid #63b32e;
-    padding:20px 40px;
-    z-index:1000;
-
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+position:fixed;
+top:0;
+width:100%;
+background:#1f1713;
+border-bottom:3px solid #69b638;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
 }
 
 .logo{
-    font-size:32px;
-    font-weight:bold;
-    color:#63b32e;
+font-size:32px;
+font-weight:bold;
+color:#69b638;
 }
 
 .nav-links{
-    display:flex;
-    gap:20px;
+display:flex;
+gap:15px;
 }
 
 .nav-links a{
-    text-decoration:none;
-    background:#63b32e;
-    color:white;
-    padding:10px 18px;
-    border-radius:6px;
-    font-weight:bold;
+text-decoration:none;
+background:#69b638;
+color:white;
+padding:10px 15px;
+border-radius:6px;
+font-weight:bold;
 }
 
 .hero{
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
 }
 
 .hero p{
-    font-size:22px;
-    margin-top:15px;
-    max-width:800px;
+font-size:22px;
+max-width:800px;
 }
 
 .btn{
-    margin-top:25px;
-    display:inline-block;
-    background:#63b32e;
-    color:white;
-    text-decoration:none;
-    padding:15px 30px;
-    border-radius:8px;
-    font-weight:bold;
-    font-size:18px;
+margin-top:30px;
+display:inline-block;
+padding:15px 30px;
+background:#69b638;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
 }
 
 .server-box{
-    margin-top:40px;
-    background:#3a2a20;
-    border:4px solid #63b32e;
-    padding:25px;
-    border-radius:12px;
-    width:350px;
+margin-top:40px;
+background:#2c2019;
+padding:25px;
+border:3px solid #69b638;
+border-radius:12px;
+width:350px;
 }
 
-    </style>
+section{
+padding:100px 8%;
+}
+
+.section-title{
+font-size:45px;
+color:#69b638;
+margin-bottom:30px;
+}
+
+.card{
+background:#2c2019;
+border:3px solid #69b638;
+padding:25px;
+border-radius:12px;
+margin-top:20px;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#1f1713;
+border-top:3px solid #69b638;
+}
+
+</style>
 </head>
 
 <body>
+
 <div class="navbar">
 
-    <div class="logo">
-        ⛏️ DEXLISCH GAMING
-    </div>
+<div class="logo">
+⛏️ DEXLISCH GAMING
+</div>
 
-    <div class="nav-links">
-        <a href="#startseite">Home</a>
-        <a href="#texturepacks">Packs</a>
-        <a href="#coins">Coins</a>
-        <a href="#shop">Shop</a>
-        <a href="#faq">FAQ</a>
-    </div>
+<div class="nav-links">
+<a href="#start">Home</a>
+<a href="#texturepacks">Packs</a>
+<a href="#coins">Coins</a>
+<a href="#shop">Shop</a>
+<a href="#faq">FAQ</a>
+</div>
 
 </div>
-    <section id="startseite">
 
-        <h1>DEXLISCH NETWORK</h1>
+<section id="start" class="hero">
 
-        <div class="placeholder">
-            HIER KOMMT SPÄTER DIE STARTSEITE
-        </div>
+<h1>DEXLISCH GAMING</h1>
 
-    </section>
+<p>
+Die Community für Texturepacks, Coins,
+Ränge, Minispiele und Minecraft-Spieler.
+</p>
 
-    <section id="texturepacks">
+<a class="btn" href="#texturepacks">
+Jetzt entdecken
+</a>
 
-        <h2>TEXTUREPACKS</h2>
+<div class="server-box">
+<h3>🟢 Server Online</h3>
+<br>
+<p>IP: cranSMP.aternos.me</p>
+</div>
 
-        <div class="placeholder">
-            HIER KOMMT SPÄTER DIE TEXTUREPACK-GALERIE
-        </div>
+</section>
 
-    </section>
+<section id="texturepacks">
 
-    <section id="coins">
+<h2 class="section-title">🎨 Texturepacks</h2>
 
-        <h2>DEXLISCHCOINS</h2>
+<div class="card">
+Die Texturepack-Galerie wird hier später eingebaut.
+</div>
 
-        <div class="placeholder">
-            HIER KOMMT SPÄTER DAS COIN-SYSTEM
-        </div>
+</section>
 
-    </section>
+<section id="coins">
 
-    <section id="shop">
+<h2 class="section-title">🪙 DexlischCoins</h2>
 
-        <h2>RANG-SHOP</h2>
+<div class="card">
+Tägliche Belohnungen, Coins und Events folgen hier.
+</div>
 
-        <div class="placeholder">
-            HIER KOMMT SPÄTER DER SHOP
-        </div>
+</section>
 
-    </section>
+<section id="shop">
 
-    <section id="quiz">
+<h2 class="section-title">⭐ Rang-Shop</h2>
 
-        <h2>RANG-QUIZ</h2>
+<div class="card">
+Player • Premium • VIP • Dex Premium
+</div>
 
-        <div class="placeholder">
-            HIER KOMMT SPÄTER DAS QUIZ
-        </div>
+</section>
 
-    </section>
+<section id="faq">
 
-    <section id="minigames">
+<h2 class="section-title">❓ FAQ</h2>
 
-        <h2>MINISPIELE</h2>
+<div class="card">
+Fragen und Antworten werden hier angezeigt.
+</div>
 
-        <div class="placeholder">
-            HIER KOMMEN SPÄTER DIE MINISPIELE
-        </div>
+</section>
 
-    </section>
+<footer>
 
-    <section id="upload">
+<h3>Dexlisch Gaming</h3>
 
-        <h2>UPLOAD</h2>
+<p>
+Minecraft Community • Texturepacks • Coins • Shop
+</p>
 
-        <div class="placeholder">
-            HIER KOMMT SPÄTER DER PACK-UPLOAD
-        </div>
-
-    </section>
-
-    <section id="faq">
-
-        <h2>FAQ</h2>
-
-        <div class="placeholder">
-            HIER KOMMT SPÄTER DIE FAQ
-        </div>
-
-    </section>
+</footer>
 
 </body>
 </html>
