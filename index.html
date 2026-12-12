@@ -235,6 +235,20 @@ box-shadow:0 0 20px rgba(105,182,56,.5);
 <a href="#faq">FAQ</a>
 </div>
 
+<div id="userPanel" style="
+background:#2c2019;
+padding:10px 15px;
+border:2px solid #69b638;
+border-radius:10px;
+font-size:14px;
+">
+
+👤 Gast<br>
+⭐ Player<br>
+🪙 0 Coins
+
+</div>
+
 </div>
 
 <section id="start" class="hero">
@@ -572,7 +586,8 @@ Server-IP: cranSMP.aternos.me
 
 <script>
 const supabaseUrl = 'https://uobwbxnnpmnjiawlygxs.supabase.co';
-const supabaseKey = 'DEIN_ANON_KEY_HIER';
+const supabaseKey = 'sb_publishable_rLomBgEpphfqMYETyqzumw_aohmOsBD';
+
 
 const supabase = window.supabase.createClient(
     supabaseUrl,
@@ -581,5 +596,44 @@ const supabase = window.supabase.createClient(
 
 console.log("Supabase verbunden");
 </script>
+  <section id="konto">
+
+<h2 class="section-title">👤 Konto</h2>
+
+<div class="card">
+
+<input
+id="email"
+type="email"
+placeholder="E-Mail"
+style="
+width:100%;
+padding:15px;
+margin-bottom:10px;
+">
+
+<input
+id="password"
+type="password"
+placeholder="Passwort"
+style="
+width:100%;
+padding:15px;
+margin-bottom:10px;
+">
+
+<button id="registerBtn" class="btn">
+Registrieren
+</button>
+
+<button id="loginBtn" class="btn">
+Anmelden
+</button>
+
+<p id="status"></p>
+
+</div>
+
+</section>
 </body>
 </html>
