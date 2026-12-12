@@ -9,38 +9,136 @@
 
     <style>
 
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-        }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-        body{
-            background:#0b0807;
-            color:white;
-            font-family:Arial,sans-serif;
-        }
+html{
+    scroll-behavior:smooth;
+}
 
-        section{
-            min-height:100vh;
-            padding:80px;
-        }
+body{
+    background:linear-gradient(180deg,#120d0b,#2b1f18);
+    color:white;
+    font-family:Arial,sans-serif;
+}
 
-        h1,h2{
-            margin-bottom:20px;
-        }
+section{
+    min-height:100vh;
+    padding:100px 8%;
+}
 
-        .placeholder{
-            border:4px dashed #57b12f;
-            padding:40px;
-            margin-top:20px;
-        }
+h1{
+    font-size:70px;
+    color:#ffffff;
+}
+
+h2{
+    font-size:50px;
+    color:#63b32e;
+    margin-bottom:30px;
+}
+
+.placeholder{
+    background:#3a2a20;
+    border:4px solid #63b32e;
+    padding:40px;
+    border-radius:10px;
+    margin-top:20px;
+    box-shadow:0 0 25px rgba(99,179,46,0.35);
+}
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#1b1411;
+    border-bottom:3px solid #63b32e;
+    padding:20px 40px;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#63b32e;
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    background:#63b32e;
+    color:white;
+    padding:10px 18px;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero p{
+    font-size:22px;
+    margin-top:15px;
+    max-width:800px;
+}
+
+.btn{
+    margin-top:25px;
+    display:inline-block;
+    background:#63b32e;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.server-box{
+    margin-top:40px;
+    background:#3a2a20;
+    border:4px solid #63b32e;
+    padding:25px;
+    border-radius:12px;
+    width:350px;
+}
 
     </style>
 </head>
 
 <body>
+<div class="navbar">
 
+    <div class="logo">
+        ⛏️ DEXLISCH GAMING
+    </div>
+
+    <div class="nav-links">
+        <a href="#startseite">Home</a>
+        <a href="#texturepacks">Packs</a>
+        <a href="#coins">Coins</a>
+        <a href="#shop">Shop</a>
+        <a href="#faq">FAQ</a>
+    </div>
+
+</div>
     <section id="startseite">
 
         <h1>DEXLISCH NETWORK</h1>
